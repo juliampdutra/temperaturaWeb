@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <h1>Conversor de temperatura</h1>
+        <form th:action="@{/msg}" method="post">
+            <label>Temperatura Celsius</label>
+            <input type="text" name="temperatura" placeholder="Temperatura em C°, ex: 12.5" required>
+            <button type="submit">Converter</button>
+        </form>
+    <p>Temperatura em F° é <strong th:text="${temperatura}"></strong></p>
+
+
+</body>
+</html>
